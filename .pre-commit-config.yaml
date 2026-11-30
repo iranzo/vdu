@@ -7,7 +7,7 @@ repos:
         stages:
           - commit-msg
     repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.0
+    rev: v4.20.1
   - hooks:
       - id: check-useless-excludes
     repo: meta
@@ -79,7 +79,7 @@ repos:
   - hooks:
       - id: blacken-docs
     repo: https://github.com/asottile/blacken-docs
-    rev: 1.20.0
+    rev: 1.21.0
 
 # - repo: https://github.com/asottile/pyupgrade
 #   rev: v2.38.0
@@ -95,7 +95,7 @@ repos:
 
 # Jinja2 template validation
   - repo: https://github.com/Riverside-Healthcare/djLint
-    rev: v1.54.0
+    rev: v1.54.2
     hooks:
       - id: djlint
         files: \.(j2|jinja|jinja2|yml)$
