@@ -7,7 +7,7 @@ repos:
         stages:
           - commit-msg
     repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.1
+    rev: v4.20.6
   - hooks:
       - id: check-useless-excludes
     repo: meta
@@ -54,7 +54,7 @@ repos:
     rev: v6.0.0
   - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
   # Run the linter.
       - id: ruff
@@ -95,7 +95,7 @@ repos:
 
 # Jinja2 template validation
   - repo: https://github.com/Riverside-Healthcare/djLint
-    rev: v1.54.8
+    rev: v1.54.9
     hooks:
       - id: djlint
         files: \.(j2|jinja|jinja2|yml)$
@@ -112,13 +112,13 @@ repos:
 
 # Shell script analysis
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1-1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
 
 # Dockerfile linting (if any Dockerfiles are added)
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.16.1
+    rev: v2.17.0
     hooks:
       - id: hadolint-docker
 
