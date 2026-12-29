@@ -7,7 +7,7 @@ repos:
         stages:
           - commit-msg
     repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.6
+    rev: v4.21.2
   - hooks:
       - id: check-useless-excludes
     repo: meta
@@ -95,7 +95,7 @@ repos:
 
 # Jinja2 template validation
   - repo: https://github.com/Riverside-Healthcare/djLint
-    rev: v1.54.9
+    rev: v1.55.0
     hooks:
       - id: djlint
         files: \.(j2|jinja|jinja2|yml)$
@@ -118,7 +118,7 @@ repos:
 
 # Dockerfile linting (if any Dockerfiles are added)
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.17.0
+    rev: v2.18.0
     hooks:
       - id: hadolint-docker
 
